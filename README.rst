@@ -36,6 +36,10 @@ Installation
 This is not on pypi, if anybody besides me would use that, it would need to be
 installed manually or via pipx directly from my github.
 
+.. code:: bash
+
+   pipx install git+https://github.com/dickerdackel/sprite-finder
+
 
 Support / Contributing
 ----------------------
