@@ -106,7 +106,7 @@ def main():
             elif e.type == pygame.KEYDOWN:
                 if e.key in {pygame.K_ESCAPE, pygame.K_RETURN}:
                     running = False
-                    pprint(sorted(selection), compact=True)
+                    pprint(list(map(str, sorted(selection))), compact=True)
                 elif e.key == pygame.K_DELETE:
                     selection.clear()
 
