@@ -1,6 +1,6 @@
 [project]
-name = "FIXME"
-description = "FIXME"
+name = "sprite-finder"
+description = "Find sequential sprite numbers on a sprite sheet"
 version = "0.0.1"
 readme = "README.rst"
 
@@ -18,23 +18,16 @@ classifiers = [
 license = "MIT"
 license-files = ["LICENSE"]
 
-dependencies = [ ]
-
-[dependency-groups]
-docs = [
-    "build",
-    "setuptools",
-    "sphinx",
-    "sphinx-autobuild",
-    "furo",
+dependencies = [
+    'pygame-ce',
 ]
 
 [project.scripts]
-FIXME = "FIXME.__main__:main"
+sprite-finder = "spritefinder.__main__:main"
 
 [project.urls]
-homepage = "https://github.com/dickerdackel/FIXME"
-bugtracker = "https://github.com/DickerDackel/FIXME/issues"
+homepage = "https://github.com/dickerdackel/sprite-finder"
+bugtracker = "https://github.com/DickerDackel/sprite-finder/issues"
 
 [build-system]
 requires = ["setuptools"]
