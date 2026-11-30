@@ -5,12 +5,6 @@ This is my internal tool.  To simplify things, I started to just assign
 sequential numbers to all sprites on a sheet.  Counting x/y coordinates is
 tedious and error prone.
 
-This tool shows all sprites on screen, highlights the current sprite on hover,
-left mouse selects sprites, right mouse deselects them.
-
-When exiting with ESC or RETURN, the list numbers of selected sprites is
-printed as single quoted strings.
-
 Synopsis
 --------
 
@@ -29,6 +23,17 @@ Synopsis
                               The size of an individual sprte cell
         -s, --spacing SPACING
                               Optional spacing between sprites on the grid
+
+Usage
+-----
+
+This tool shows all sprites on screen, highlights the current sprite on hover.
+
+- lmb: select sprite (also shows number)
+- rmb: deselect sprite
+- del: clear selection
+ - ESC / RETURN: Exit and print selection as a list of quoted strings.
+
 
 Installation
 ------------

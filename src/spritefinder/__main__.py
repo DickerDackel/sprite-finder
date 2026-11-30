@@ -108,6 +108,8 @@ def main():
                     output = sorted(selection)
                     for i in range(0, len(output), 16):
                         print(', '.join(f"'{cell}'" for cell in output[i:i + 16]))
+                elif e.key == pygame.K_DELETE:
+                    selection.clear()
 
         renderer.draw_color = 'darkslategrey'
         renderer.clear()
