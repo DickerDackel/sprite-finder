@@ -4,6 +4,7 @@ import argparse
 import sys
 
 from os import environ
+from pprint import pprint
 
 import pygame
 import pygame._sdl2 as sdl2
@@ -105,9 +106,7 @@ def main():
             elif e.type == pygame.KEYDOWN:
                 if e.key in {pygame.K_ESCAPE, pygame.K_RETURN}:
                     running = False
-                    output = sorted(selection)
-                    for i in range(0, len(output), 16):
-                        print(', '.join(f"'{cell}'" for cell in output[i:i + 16]))
+                    pprint(sorted(selection), compact=True)
                 elif e.key == pygame.K_DELETE:
                     selection.clear()
 
@@ -117,10 +116,10 @@ def main():
 
         mb = pygame.mouse.get_pressed()
         mp = pygame.mouse.get_pos()
-        if mb[0]:
+        if mb[0] and rect.collidepoint(mp):
             cell = screen_to_cell(mp, cell_size, cells_x)
             selection.add(cell)
-        elif mb[2]:
+        elif mb[2] and rect.collidepoint(mp):
             cell = screen_to_cell(mp, cell_size, cells_x)
             selection.discard(cell)
 
