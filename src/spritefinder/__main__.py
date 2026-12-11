@@ -125,7 +125,10 @@ def main():
 
         cell = screen_to_cell(mp, cell_size, cells_x)
         r = cell_to_rect(cell, cells_x, cell_size)
+
         highlight_cell(renderer, r, 'red')
+        num_r = numbers[cell].get_rect(midbottom=r.midbottom)
+        numbers[cell].draw(dstrect=num_r)
 
         for cell in selection:
             r = cell_to_rect(cell, cells_x, cell_size)
