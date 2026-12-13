@@ -1,7 +1,7 @@
 [project]
 name = "sprite-finder"
 description = "Find sequential sprite numbers on a sprite sheet"
-version = "0.0.2"
+version = "0.0.3"
 readme = "README.rst"
 
 authors = [

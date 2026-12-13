@@ -7,8 +7,8 @@ is tedious and error prone.
 This tool shows all sprites on screen, highlights the current sprite on
 hover, left mouse selects sprites, right mouse deselects them.
 
-When exiting with ESC or RETURN, the list numbers of selected sprites is
-printed as single quoted strings.
+When exiting with ESC, RETURN, or CTRL-q, the list numbers of selected sprites
+is printed as single quoted strings.
 
 ## Synopsis
 

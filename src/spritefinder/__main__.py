@@ -104,7 +104,7 @@ def main():
             if e.type == pygame.QUIT:
                 running = False
             elif e.type == pygame.KEYDOWN:
-                if e.key in {pygame.K_ESCAPE, pygame.K_RETURN}:
+                if e.key in {pygame.K_ESCAPE, pygame.K_RETURN} or e.key == pygame.K_q and e.mod & pygame.KMOD_CTRL:
                     running = False
                     pprint(list(map(str, sorted(selection))), compact=True)
                 elif e.key == pygame.K_DELETE:
