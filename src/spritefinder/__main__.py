@@ -56,6 +56,8 @@ def screen_to_cell(pos, cell_size, cells_x):
 def main():
     pygame.init()
 
+    pygame.mouse.set_visible(False)
+
     clock = pygame.time.Clock()
     window = pygame.Window(title=TITLE, fullscreen_desktop=True)
     screen = pygame.Rect(0, 0, *window.size)
